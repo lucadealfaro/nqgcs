@@ -3,4 +3,4 @@
 
 __version__ = "0.1.0"
 
-from .nqgcs import __all__
+from .nqgcs import NQGCS
