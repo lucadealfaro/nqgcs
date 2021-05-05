@@ -1,4 +1,3 @@
-
 import setuptools
 
 from nqgcs  import __version__
@@ -6,7 +5,7 @@ from nqgcs  import __version__
 setuptools.setup(
     name = "nqgcs",
     version = __version__,
-    url = 'https://bitbucket.org/luca_de_alfaro/nqdb/src/master/',
+    url = 'https://bitbucket.org/luca_de_alfaro/nqgcs/src/master/',
     license = 'BSD',
     author = 'Luca de Alfaro',
     author_email = 'luca@dealfaro.com, massimo.dipierro@gmail.com',
