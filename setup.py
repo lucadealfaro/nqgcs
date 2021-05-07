@@ -1,8 +1,11 @@
 import setuptools
 
+with open("README.md", "r", encoding="utf-8") as fh:
+    long_description = fh.read()
+
 setuptools.setup(
     name = "nqgcs",
-    version = "0.1.0",
+    version = "0.1.1",
     url = 'https://bitbucket.org/luca_de_alfaro/nqgcs',
     license = 'BSD',
     author = 'Luca de Alfaro',
@@ -10,7 +13,7 @@ setuptools.setup(
     maintainer = 'Luca de Alfaro',
     maintainer_email = 'luca@dealfaro.com',
     description = 'Interface to Google Cloud Storage',
-    long_description = "",
+    long_description = long_description,
     long_description_content_type = "text/markdown",
     packages = ['nqgcs'],
     install_requires=[
