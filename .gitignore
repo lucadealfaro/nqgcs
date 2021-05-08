@@ -11,4 +11,5 @@ dist/*
 luca_*
 keys/*
 nqdb.egg-info
+HOWTO.md
 
