@@ -7,16 +7,16 @@ from google.cloud import storage
 
 class NQGCS(object):
 
-    def __init__(self, json_key=None):
+    def __init__(self, json_key_path=None):
         """
         Builds an NQGCS access controller.
-        :param json_key: a json key to create the client.
+        :param json_key_path: path to a json key to create the client.
         On appengine, one can avoid it.
         Another way is to provide the path to the json via:
         export GOOGLE_APPLICATION_CREDENTIALS="[PATH]"
         """
-        if json_key is not None:
-            self.client = storage.Client.from_service_account_json(json_key)
+        if json_key_path is not None:
+            self.client = storage.Client.from_service_account_json(json_key_path)
         else:
             self.client = storage.Client()
 

@@ -9,7 +9,7 @@ Usage:
 ```python
 form nqgcs import NQGCS
 
-nqgcs = NQGCS(json_key="your json key to gcs")
+nqgcs = NQGCS(json_key_path="your json key to gcs")
 ```        
 
 The json key above is not needed on Appengine. 
