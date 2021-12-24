@@ -18,6 +18,7 @@ setuptools.setup(
     packages = ['nqgcs'],
     install_requires=[
         "google-cloud-storage",
+        "google-auth",
     ],
     zip_safe = False,
     platforms = 'any',
