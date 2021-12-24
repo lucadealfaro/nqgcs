@@ -6,20 +6,36 @@ Usage:
 
 # Create an NQGCS object 
 
+There are three ways.  On Appengine, you can do simply:
+
 ```python
-form nqgcs import NQGCS
+from nqgcs import NQGCS
 
-nqgcs = NQGCS(json_key_path="your json key to gcs")
-```        
+nqgcs = NQGCS()
+```
 
-The json key above is not needed on Appengine. 
-The json key is also not needed if you use: 
+You can do the above also if you use: 
 
 ```commandline
 export GOOGLE_APPLICATION_CREDENTIALS="[PATH]"
 ```
 
-in the shell. 
+Otherwise, you can use a json key file.  You can either pass the 
+path to the file: 
+
+```python
+from nqgcs import NQGCS
+
+nqgcs = NQGCS(json_key_path="your json key to gcs")
+```
+
+Or you can pass the file content, read via json:
+
+```python
+from nqgcs import NQGCS
+
+nqgcs = NQGCS(keys=keys)
+```
 
 # Access GCS
 
